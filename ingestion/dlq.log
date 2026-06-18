@@ -1,0 +1,4 @@
+{"trace_id":"test-trace-critical-999","level":"FATAL","service":"payment-framework","message":"Crash: Cannot reach database connection pool for [REDACTED_EMAIL]","timestamp":"2026-06-19T02:00:00Z","metadata":{"cc_details":"Card used: [REDACTED_CC]"}}
+{"trace_id":"test-trace-standard-000","level":"INFO","service":"payment-framework","message":"User successfully checked out.","timestamp":"2026-06-19T02:00:00Z","metadata":{}}
+{"trace_id":"test-trace-critical-999","level":"FATAL","service":"payment-framework","message":"Crash: Cannot reach database connection pool for [REDACTED_EMAIL]","timestamp":"2026-06-19T02:00:00Z","metadata":{"cc_details":"Card used: [REDACTED_CC]"}}
+{"trace_id":"test-trace-standard-000","level":"INFO","service":"payment-framework","message":"User successfully checked out.","timestamp":"2026-06-19T02:00:00Z","metadata":{}}
